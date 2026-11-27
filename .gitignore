@@ -1,0 +1,4 @@
+# 本地生成物与敏感文件不进仓库
+xray-client/
+*.log
+.DS_Store
