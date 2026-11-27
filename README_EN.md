@@ -17,7 +17,7 @@ Deploy a **VLESS + REALITY** node on a VPS with one command. When it finishes yo
 Requires a VPS running Ubuntu 20.04+ / Debian 11+, with root access.
 
 ```bash
-git clone https://github.com/<your-username>/xray-node-kit.git
+git clone https://github.com/yscyao1/xray-node-kit.git
 cd xray-node-kit
 sudo bash install.sh
 ```

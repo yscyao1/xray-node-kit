@@ -17,7 +17,7 @@
 要求：Ubuntu 20.04+ / Debian 11+ 的 VPS，root 权限。
 
 ```bash
-git clone https://github.com/<你的用户名>/xray-node-kit.git
+git clone https://github.com/yscyao1/xray-node-kit.git
 cd xray-node-kit
 sudo bash install.sh
 ```
